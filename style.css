@@ -1,0 +1,18 @@
+body{
+  padding: 25px;
+}
+.title {
+  padding-left: 26%;
+	color: #5C6AC4;
+}
+
+div{
+  display: inline-block;
+  margin-left: 28%;
+  border: solid;
+  height: 110px;
+  width: 200px;
+  background-color: cadetblue;
+  text-align: center;
+  font-size:45px;
+}
